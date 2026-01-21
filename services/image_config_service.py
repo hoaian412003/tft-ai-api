@@ -1,6 +1,6 @@
 """Service for managing image area configurations from database"""
 
-from models.image_area_config import ImageAreaConfig
+from model.image_area_config import ImageAreaConfig
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, scoped_session
 from typing import Dict, Optional

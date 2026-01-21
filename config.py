@@ -10,8 +10,16 @@ IMAGE_AREA_CONFIG = {
         'x1': 656,
         'y1': 2,
         'x2': 1221,
-        'y2': 54
-    }
+        'y2': 54,
+        "pattern": r"\d-\d"
+    },
+    "gold": {
+        'x1': 888,
+        'y1': 868,
+        'x2': 1034,
+        'y2': 918,
+        'pattern': r"\d"
+    },
 }
 
 # SQLAlchemy configuration

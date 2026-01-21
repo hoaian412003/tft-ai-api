@@ -136,11 +136,6 @@ class ImageController:
     @args(ImageToolsDto)
     def get_metadata(self, args: ImageToolsDto):
         image = ImageService(args.image_path)
-        round_number = image.read_round_number(debug_mode=True)
-        return {'round_number': round_number}
+        metadata = image.read_meta_data(debug_mode=True)
+        return metadata
     
-    @action("get_configs", methods=['GET'])
-    def get_configs(self):
-        """Get all image area configurations from database"""
-        configs = self.image_config_service.get_all_configs()
-        return {'configs': configs, 'total': len(configs)}
