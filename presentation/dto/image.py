@@ -7,3 +7,4 @@ from presentation.base import query_param
 class ImageToolsDto(BaseDTO):
     """DTO for image tools - interactive rectangle drawing"""
     image_path: str = query_param()
+

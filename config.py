@@ -7,10 +7,10 @@ FRAMES_DIR = os.path.join(BASE_DIR, 'output/frames')
 
 IMAGE_AREA_CONFIG = {
     "round": {
-        'x1': 656,
-        'y1': 2,
-        'x2': 1221,
-        'y2': 54,
+        'x1': 822,
+        'y1': 12,
+        'x2': 860,
+        'y2': 31,
         "pattern": r"\d-\d"
     },
     "gold": {

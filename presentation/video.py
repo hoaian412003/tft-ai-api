@@ -3,7 +3,6 @@
 from presentation.base import controller, action, args
 from presentation.dto.video import DownloadVideoDto
 from services.video import VideoService
-from database import db
 
 
 @controller("video")

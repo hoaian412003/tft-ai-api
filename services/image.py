@@ -25,7 +25,7 @@ class ImageService:
         
         # Initialize PaddleOCR (use_angle_cls=True for rotated text, lang='en' for English)
         self.ocr = PaddleOCR(use_angle_cls=False, lang='en', show_log=False)
-    
+
     # Old version
     def read_round_number(self, debug_mode=False):
         """Read round number from the image using OCR"""
